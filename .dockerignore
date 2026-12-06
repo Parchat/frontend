@@ -1,5 +1,6 @@
 # Ignorar dependencias locales
 node_modules
+.next
 
 # Ignorar config de Git
 .git
